@@ -1,16 +1,16 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "teams": [
     {
       "team": "Mickunu Stumykla",
       "points": 6846.25,
-      "delta": 83.25,
+      "delta": 0.0,
       "rank": 1
     },
     {
       "team": "Coleslaw Salads",
       "points": 6709.5,
-      "delta": 12.75,
+      "delta": 0.0,
       "rank": 2
     },
     {
@@ -22,37 +22,37 @@
     {
       "team": "Panevezio 76ers",
       "points": 6163.5,
-      "delta": 33.75,
+      "delta": 0.0,
       "rank": 4
     },
     {
       "team": "Milwaukee Bucks",
       "points": 6150.5,
-      "delta": 37.0,
+      "delta": 0.0,
       "rank": 5
     },
     {
       "team": "Sacramento Kings",
       "points": 6132.0,
-      "delta": 91.75,
+      "delta": 0.0,
       "rank": 6
     },
     {
       "team": "Kauno Cavalieriai",
       "points": 6082.25,
-      "delta": 42.0,
+      "delta": 0.0,
       "rank": 7
     },
     {
       "team": "Indiana Pacers",
       "points": 5813.75,
-      "delta": 59.0,
+      "delta": 0.0,
       "rank": 8
     },
     {
       "team": "Oklahoma City Thunder",
       "points": 5767.75,
-      "delta": 46.25,
+      "delta": 0.0,
       "rank": 9
     },
     {
@@ -70,19 +70,19 @@
     {
       "team": "Panevezio ROZYNAS",
       "points": 5459.25,
-      "delta": 45.0,
+      "delta": 0.0,
       "rank": 12
     },
     {
       "team": "Taurages Knicks",
       "points": 5382.75,
-      "delta": 69.5,
+      "delta": 0.0,
       "rank": 13
     },
     {
       "team": "Minnesota Timberwolves",
       "points": 5349.25,
-      "delta": 79.25,
+      "delta": 0.0,
       "rank": 14
     },
     {
