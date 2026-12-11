@@ -1,106 +1,106 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "teams": [
     {
       "team": "Mickunu Stumykla",
-      "points": 6846.25,
-      "delta": 0.0,
+      "points": 6992.25,
+      "delta": 146.0,
       "rank": 1
     },
     {
       "team": "Coleslaw Salads",
-      "points": 6709.5,
-      "delta": 0.0,
+      "points": 6894.75,
+      "delta": 185.25,
       "rank": 2
     },
     {
       "team": "Deivio Pelikanai",
-      "points": 6303.25,
-      "delta": 0.0,
+      "points": 6476.0,
+      "delta": 172.75,
       "rank": 3
     },
     {
       "team": "Panevezio 76ers",
-      "points": 6163.5,
-      "delta": 0.0,
+      "points": 6345.5,
+      "delta": 182.0,
       "rank": 4
     },
     {
-      "team": "Milwaukee Bucks",
-      "points": 6150.5,
-      "delta": 0.0,
+      "team": "Kauno Cavalieriai",
+      "points": 6333.0,
+      "delta": 250.75,
       "rank": 5
     },
     {
-      "team": "Sacramento Kings",
-      "points": 6132.0,
-      "delta": 0.0,
+      "team": "Milwaukee Bucks",
+      "points": 6328.75,
+      "delta": 178.25,
       "rank": 6
     },
     {
-      "team": "Kauno Cavalieriai",
-      "points": 6082.25,
-      "delta": 0.0,
+      "team": "Sacramento Kings",
+      "points": 6275.0,
+      "delta": 143.0,
       "rank": 7
     },
     {
       "team": "Indiana Pacers",
-      "points": 5813.75,
-      "delta": 0.0,
+      "points": 5979.5,
+      "delta": 165.75,
       "rank": 8
     },
     {
       "team": "Oklahoma City Thunder",
-      "points": 5767.75,
-      "delta": 0.0,
+      "points": 5917.5,
+      "delta": 149.75,
       "rank": 9
     },
     {
       "team": "Tml Raptors",
-      "points": 5727.0,
-      "delta": 0.0,
+      "points": 5890.25,
+      "delta": 163.25,
       "rank": 10
     },
     {
       "team": "Miami Olimpas",
-      "points": 5510.5,
-      "delta": 0.0,
+      "points": 5645.0,
+      "delta": 134.5,
       "rank": 11
     },
     {
       "team": "Panevezio ROZYNAS",
-      "points": 5459.25,
-      "delta": 0.0,
+      "points": 5613.0,
+      "delta": 153.75,
       "rank": 12
     },
     {
       "team": "Taurages Knicks",
-      "points": 5382.75,
-      "delta": 0.0,
+      "points": 5564.5,
+      "delta": 181.75,
       "rank": 13
     },
     {
       "team": "Minnesota Timberwolves",
-      "points": 5349.25,
-      "delta": 0.0,
+      "points": 5457.75,
+      "delta": 108.5,
       "rank": 14
     },
     {
       "team": "LAL Silinskas",
-      "points": 5271.25,
-      "delta": 0.0,
+      "points": 5444.25,
+      "delta": 173.0,
       "rank": 15
     },
     {
       "team": "Siauliu Siauliai",
-      "points": 4932.0,
-      "delta": 0.0,
+      "points": 5102.0,
+      "delta": 170.0,
       "rank": 16
     },
     {
       "team": "CHICAGO BULLS",
-      "points": 4829.25,
-      "delta": 0.0,
+      "points": 5043.75,
+      "delta": 214.5,
       "rank": 17
     }
   ]
